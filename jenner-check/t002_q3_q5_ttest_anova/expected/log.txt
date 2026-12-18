@@ -1,0 +1,55 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* From HW 1/HW1.sas (Group 4, BUAN 6337). The only change is that the CSV read
+5             is replaced by an inline sample of the same columns. */
+6          Data a1;
+7          Infile datalines DLM=',' Missover;
+8          Length Customer $ 12 State $ 12 Education $ 20 EmploymentStatus $ 15 Gender $ 2 Policy_Type $ 15 Policy $ 15 Sales_Channel $ 12 Vehicle_Class $ 15;
+9          Input Customer$ State$ Customer_Lifetime_Value Response$ Coverage$ Education$ Effective_To_Date$ Employment_Status$ Gender$ Income Location_Code$ Marital_Status$ Monthly_Premium_Auto Months_Since_Last_Claim Months_Since_Policy_Inception Number_of_Open_Complaints Number_of_Policies Policy_Type$ Policy$ Renew_Offer_Type$ Sales_Channel$ Total_Claim_Amount Vehicle_Class$ Vehicle_Size$ ;
+10         datalines;
+41         ;
+42         Run;
+NOTE: Variable EmploymentStatus is uninitialized.
+
+NOTE: The data set WORK.A1 has 30 observations and 25 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+43
+44         /*Q3*/
+45         Proc ttest;
+46         var Customer_Lifetime_Value;
+47         class Vehicle_Size; where Vehicle_Size in ("Large", "Medsize");
+48         Run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.33 seconds
+      cpu time            0.30 seconds
+      
+
+49
+50         /*Q4*/
+51         Proc ttest;
+52         var Customer_Lifetime_Value;
+53         class Gender;
+54         Run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.26 seconds
+      cpu time            0.26 seconds
+      
+
+55
+56         /*Q5*/
+57         Proc ANOVA;
+58         class Sales_Channel;
+59         model Customer_Lifetime_Value=Sales_Channel;
+60         Run;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+

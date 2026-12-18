@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_q7_q8_chisq_tukey",
+  "source_file": "HW 1/HW1.sas",
+  "source_blob_sha": "a3390c545a7c98d5679e16a39295b875b3d846fc",
+  "source_commit": "a3602dd56848d2092f9d744b8022fb3906039d34",
+  "notes": "Homework 1 questions; CSV read replaced by 30 inline sample rows with the same columns; analysis steps unchanged."
+}
