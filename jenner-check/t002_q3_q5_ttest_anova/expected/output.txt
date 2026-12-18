@@ -1,0 +1,85 @@
+                                                   The Jenner System               16:18 Friday, December 18, 2026     1
+
+                                                  The TTEST Procedure
+                                           Variable:  Customer_Lifetime_Value
+
+                Vehicle_Size  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                Large                               9    6318.2    2873.0     957.7    2654.0    9929.0
+                Medsize                             9    7621.2    2325.6     775.2    2833.0    9432.0
+                Diff (1-2)    Pooled                    -1303.0    2613.7    1232.1                    
+                Diff (1-2)    Satterthwaite             -1303.0              1232.1                    
+
+                Vehicle_Size  Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                Large                          6318.2    4109.8    8526.6    2873.0    1940.6    5504.0
+                Medsize                        7621.2    5833.6    9408.8    2325.6    1570.8    4455.3
+                Diff (1-2)    Pooled          -1303.0   -3914.9    1308.9    2613.7    1946.6    3977.8
+                Diff (1-2)    Satterthwaite   -1303.0   -3924.2    1318.2                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            16     -1.06    0.3060
+                                 Satterthwaite  Unequal      15.335     -1.06    0.3066
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         8         8      1.53    0.5636
+
+                                                   The Jenner System               16:18 Friday, December 18, 2026     2
+
+                                                  The TTEST Procedure
+                                           Variable:  Customer_Lifetime_Value
+
+                 Gender      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                                15    7465.4    2908.1     750.9    2654.0   11149.0
+                 M                                15    7332.7    2628.1     678.6    2833.0   11322.0
+                 Diff (1-2)  Pooled                      132.7    2771.7    1012.1                    
+                 Diff (1-2)  Satterthwaite               132.7              1012.1                    
+
+                 Gender      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 F                            7465.4    5854.9    9075.9    2908.1    2129.1    4586.4
+                 M                            7332.7    5877.3    8788.1    2628.1    1924.1    4144.8
+                 Diff (1-2)  Pooled            132.7   -1940.4    2205.9    2771.7    2199.5    3748.5
+                 Diff (1-2)  Satterthwaite     132.7   -1941.3    2206.8                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            28      0.13    0.8966
+                                 Satterthwaite  Unequal      27.718      0.13    0.8966
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        14        14      1.22    0.7100
+
+                                                   The Jenner System               16:18 Friday, December 18, 2026     3
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information               
+
+                                 Class            Levels  Values                      
+                                 -------------  --------  ----------------------------
+                                 Sales_Channel         4  Agent Branch Call_Center Web
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                      Dependent Variable: Customer_Lifetime_Value
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Sales_Channel            3   14153350.6111    4717783.5370       0.61     0.6145
+                    Error                   26  201078692.3556    7733795.8598
+                    Corrected Total         29  215232042.9667
+
+                                 R-Square: 0.0658  Root MSE: 2780.9703  Mean: 7399.0333
+
+
+

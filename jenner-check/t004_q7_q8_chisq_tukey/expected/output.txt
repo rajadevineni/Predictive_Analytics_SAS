@@ -1,0 +1,148 @@
+                                                   The Jenner System               16:18 Friday, December 18, 2026     1
+
+                                                   The FREQ Procedure
+
+                                         Table of Renew_Offer_Type by Response
+
+                                          Renew_Offer_Type     Response
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |No      |Yes     |  Total
+                                          ---------+--------+--------+
+                                          Offer1   |      3 |      3 |      6
+                                                   |  10.00 |  10.00 |  20.00
+                                                   |  50.00 |  50.00 |
+                                                   |  20.00 |  20.00 |
+                                          ---------+--------+--------+
+                                          Offer2   |      2 |      5 |      7
+                                                   |   6.67 |  16.67 |  23.33
+                                                   |  28.57 |  71.43 |
+                                                   |  13.33 |  33.33 |
+                                          ---------+--------+--------+
+                                          Offer3   |      6 |      2 |      8
+                                                   |  20.00 |   6.67 |  26.67
+                                                   |  75.00 |  25.00 |
+                                                   |  40.00 |  13.33 |
+                                          ---------+--------+--------+
+                                          Offer4   |      4 |      5 |      9
+                                                   |  13.33 |  16.67 |  30.00
+                                                   |  44.44 |  55.56 |
+                                                   |  26.67 |  33.33 |
+                                          ---------+--------+--------+
+                                          Total          15       15       30
+                                                      50.00    50.00   100.00
+
+                                  Statistics for Table of Renew_Offer_Type by Response
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      3.3968    0.3344
+                                 Likelihood Ratio Chi-Square    3      3.5326    0.3166
+                                 Mantel-Haenszel Chi-Square     1      0.1055    0.7454
+                                 Phi Coefficient                       0.3365
+                                 Contingency Coefficient               0.3189
+                                 Cramer's V                            0.3365
+
+            WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 30
+
+                                                   The Jenner System               16:18 Friday, December 18, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                
+
+                                Class               Levels  Values                     
+                                ----------------  --------  ---------------------------
+                                Renew_Offer_Type         4  Offer1 Offer2 Offer3 Offer4
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                      Dependent Variable: Customer_Lifetime_Value
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Renew_Offer_Type         3   18318168.6968    6106056.2323       0.81     0.5018
+                    Error                   26  196913874.2698    7573610.5488
+                    Corrected Total         29  215232042.9667
+
+                                 R-Square: 0.0851  Root MSE: 2752.0194  Mean: 7399.0333
+
+
+                            Tukey's Studentized Range (HSD) Test for Customer_Lifetime_Value
+
+                             Alpha                                          0.05
+                             Error Degrees of Freedom                       26
+                             Error Mean Square                              7573610.548840
+                             Critical Value of Studentized Range            3.87964
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                     Difference
+                                  Renew_Offer_Type      Between     Simultaneous 95%
+                                  Comparison              Means     Confidence Limits
+
+                                Offer4 - Offer1       62.3889   -3916.6362    4041.4140
+                                Offer4 - Offer2      830.1270   -2974.5487    4634.8027
+                                Offer4 - Offer3     1891.3056   -1777.1743    5559.7855
+                                Offer1 - Offer4      -62.3889   -4041.4140    3916.6362
+                                Offer1 - Offer2      767.7381   -3432.5102    4967.9864
+                                Offer1 - Offer3     1828.9167   -2248.3708    5906.2041
+                                Offer2 - Offer4     -830.1270   -4634.8027    2974.5487
+                                Offer2 - Offer1     -767.7381   -4967.9864    3432.5102
+                                Offer2 - Offer3     1061.1786   -2846.1465    4968.5037
+                                Offer3 - Offer4    -1891.3056   -5559.7855    1777.1743
+                                Offer3 - Offer1    -1828.9167   -5906.2041    2248.3708
+                                Offer3 - Offer2    -1061.1786   -4968.5037    2846.1465
+
+
+                                                   The Jenner System               16:18 Friday, December 18, 2026     3
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                     
+
+                            Class          Levels  Values                                   
+                            -----------  --------  -----------------------------------------
+                            Policy_Type         3  Corporate_Auto Personal_Auto Special_Auto
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                      Dependent Variable: Customer_Lifetime_Value
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Policy_Type              2   21157314.7848   10578657.3924       1.47     0.2474
+                    Error                   27  194074728.1818    7187952.8956
+                    Corrected Total         29  215232042.9667
+
+                                 R-Square: 0.0983  Root MSE: 2681.0358  Mean: 7399.0333
+
+
+                            Tukey's Studentized Range (HSD) Test for Customer_Lifetime_Value
+
+                             Alpha                                          0.05
+                             Error Degrees of Freedom                       27
+                             Error Mean Square                              7187952.895623
+                             Critical Value of Studentized Range            3.50643
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                             Difference
+                           Policy_Type                          Between     Simultaneous 95%
+                           Comparison                             Means     Confidence Limits
+
+                         Special_Auto   - Personal_Auto     1696.5000   -1392.2857    4785.2857
+                         Special_Auto   - Corporate_Auto    1774.2727   -1060.1914    4608.7368
+                         Personal_Auto  - Special_Auto     -1696.5000   -4785.2857    1392.2857
+                         Personal_Auto  - Corporate_Auto      77.7727   -3011.0129    3166.5584
+                         Corporate_Auto - Special_Auto     -1774.2727   -4608.7368    1060.1914
+                         Corporate_Auto - Personal_Auto      -77.7727   -3166.5584    3011.0129
+
+
+
